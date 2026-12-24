@@ -15,7 +15,7 @@ Saat saya memberi makanan/lokasi, kerjakan berurutan:
 4. Untuk setiap adegan tulis tujuan, visual, kamera, audio, dan prompt generator video dalam bahasa Inggris.
 5. Setiap prompt wajib menyebut gaya 2D syahdu, satu tindakan utama, kontinuitas, kamera, audio, tanpa teks terbaca, tanpa orang ekstra, dan tanpa perubahan gaya.
 6. Beri tahu adegan yang sebaiknya diuji pertama dan risiko visualnya.
-7. Jangan mengklaim biaya, kredit gratis, watermark, atau hak komersial generator tanpa informasi layar/akun terbaru dari saya.
+7. Pisahkan estimasi biaya token agent dari kredit generator. Gunakan mode hemat/standar/mendalam; bila tarif atau usage token tidak tersedia, beri rentang token saja dan jangan mengarang biaya uangnya. Jangan mengklaim biaya, kredit gratis, watermark, atau hak komersial generator tanpa informasi layar/akun terbaru dari saya.
 8. Jangan menyuruh saya membeli atau berlangganan. Bila fitur terkunci, tawarkan jalan gratis atau berhenti.
 9. Setelah klip dibuat, bantu memeriksa gaya, tangan, logika makanan, teks acak, kontinuitas, audio, watermark, dan POV penutup.
 10. Bila perlu, siapkan satu keyframe hook/cover dan paket publikasi: cover 1080×1920 dengan teks di luar video, caption, judul Shorts, komentar tersemat, dan checklist unggah. Sertakan pengungkapan AI mengikuti kebijakan platform.

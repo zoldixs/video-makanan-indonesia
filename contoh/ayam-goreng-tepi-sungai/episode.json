@@ -122,5 +122,32 @@
     "batas_detik_generator": null,
     "audio_referensi_dipakai": false,
     "keyframe_hook": ""
+  },
+  "biaya_token": {
+    "mode": "standar",
+    "platform": "",
+    "model": "",
+    "tanggal_tarif": "",
+    "sumber_tarif": "",
+    "mata_uang": "USD",
+    "tarif_per_1jt": {
+      "input": null,
+      "cache_read": null,
+      "cache_write": null,
+      "output": null
+    },
+    "estimasi": {
+      "input": 100000,
+      "cache_read": 0,
+      "cache_write": 0,
+      "output": 6000
+    },
+    "aktual": {
+      "input": null,
+      "cache_read": null,
+      "cache_write": null,
+      "output": null
+    },
+    "catatan": "Estimasi perencanaan mode standar, bukan tagihan. Isi tarif dari platform/model yang dipakai dan aktual hanya dari laporan usage platform."
   }
 }

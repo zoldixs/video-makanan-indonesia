@@ -31,6 +31,7 @@ Semua gambar dan video demo adalah ilustrasi AI. Hak penggunaan media demo mengi
 | Storyboard | Lima adegan dari bahan sampai POV makan |
 | Prompt | Prompt bahasa Inggris siap pakai untuk generator video |
 | Produksi | Uji satu adegan, verifikasi biaya/kredit/watermark |
+| Biaya token | Estimator token agent terpisah dari kredit generator, mode hemat/standar/mendalam |
 | Pemeriksaan | Gaya, tangan, logika makanan, teks acak, audio, rasio |
 | Perakitan | Normalisasi dan penggabungan klip menjadi MP4 |
 | Publikasi | Caption dan pengungkapan AI sesuai kebijakan platform |
@@ -80,7 +81,7 @@ Buatkan konsep mie tek-tek gerobak malam saat hujan gerimis. Hook wajan
 berapi, bunyi spatula mengikuti ritme, tanpa dialog, vertikal 9:16.
 ```
 
-Agent harus menunjukkan storyboard, memperkirakan kebutuhan klip/kredit dari informasi terverifikasi, menguji satu adegan, dan menunggu persetujuan sebelum biaya berbayar atau publikasi.
+Agent harus menunjukkan storyboard, memperkirakan token agent dengan mode hemat/standar/mendalam, memperkirakan kebutuhan klip/kredit generator dari informasi terverifikasi, menguji satu adegan, dan menunggu persetujuan sebelum biaya berbayar atau publikasi.
 
 ## Struktur episode
 
@@ -98,6 +99,7 @@ python3 scripts/cek_episode.py episode.json --cek-berkas
 python3 scripts/gabung_episode.py episode.json --keluaran episode-final.mp4 --dry-run
 python3 scripts/gabung_episode.py episode.json --keluaran episode-final.mp4
 python3 scripts/buat_contact_sheet.py episode-final.mp4 --keluaran contact-sheet.jpg
+python3 scripts/hitung_biaya_token.py --dari-manifest episode.json
 ```
 
 ## Contoh

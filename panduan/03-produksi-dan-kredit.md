@@ -1,5 +1,7 @@
 # Produksi, platform, dan kredit
 
+Dokumen ini membahas kredit generator video. Biaya token agent AI dihitung terpisah dengan `08-biaya-token.md`; jangan mencampur keduanya dalam satu angka.
+
 ## Verifikasi sebelum menghasilkan
 Pada layanan yang benar-benar dipakai, periksa model/durasi, rasio 9:16 dan resolusi, biaya per klip yang tampil, apakah gratis benar-benar gratis, watermark hasil gratis, antrean/batas percobaan, hak komersial, serta apakah kredit reset dan kapan menurut zona waktu apa. Jangan mengandalkan ingatan harga lama.
 

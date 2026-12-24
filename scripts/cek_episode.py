@@ -94,6 +94,19 @@ def main():
     if referensi.get("audio_referensi_dipakai") is True:
         errors.append("audio referensi tidak boleh dipakai; buat sound design baru per adegan")
 
+    biaya=data.get("biaya_token") if isinstance(data.get("biaya_token"),dict) else None
+    if biaya is None:
+        warnings.append("manifest belum mempunyai field biaya_token untuk estimasi token agent")
+    else:
+        for tahap in ("estimasi","aktual"):
+            nilai=biaya.get(tahap) if isinstance(biaya.get(tahap),dict) else {}
+            inp=nilai.get("input"); cache=nilai.get("cache_read")
+            if isinstance(inp,(int,float)) and isinstance(cache,(int,float)) and cache>inp:
+                errors.append(f"biaya_token.{tahap}.cache_read lebih besar dari total input")
+        aktual=biaya.get("aktual") if isinstance(biaya.get("aktual"),dict) else {}
+        if any(v is not None for v in aktual.values()) and not (teks(biaya.get("model")).strip() and teks(biaya.get("tanggal_tarif")).strip()):
+            warnings.append("biaya_token.aktual terisi tetapi model/tanggal_tarif belum dicatat")
+
     fmt=data.get("format") if isinstance(data.get("format"),dict) else {}
     target=fmt.get("durasi_target_detik")
     if isinstance(target,(int,float)) and total and abs(total-target)>5:

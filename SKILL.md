@@ -28,11 +28,11 @@ Buat satu episode lengkap yang terasa seperti kenangan kuliner Indonesia: animas
 4. **Periksa rencana.** Jalankan `python3 scripts/cek_episode.py <episode.json>` sebelum memakai kredit generator.
 5. **Siapkan referensi/keyframe bila berguna.** Contact sheet atau potongan video referensi boleh memandu gaya dan gerakan, tetapi audionya tidak boleh disalin. Satu keyframe hook dapat menjadi pratinjau/cover; maksimal tiga keyframe bila pengguna memilih konsep yang berbeda warna/mood. Tetap verifikasi biaya sebelum membuatnya.
 6. **Uji satu adegan.** Buat adegan paling berisiko atau paling khas terlebih dahulu. Periksa gaya, tangan, makanan, teks acak, watermark, rasio, durasi, dan audio sebelum membuat sisanya.
-7. **Jaga biaya.** Baca biaya yang benar-benar tampil sebelum menekan tombol hasilkan. Jangan membeli, berlangganan, memakai kredit berbayar, atau mengaktifkan uji coba tanpa persetujuan eksplisit pengguna. Jangan menganggap kredit gratis pasti reset harian; verifikasi di akun/layar pengguna.
+7. **Jaga biaya.** Pisahkan biaya token agent dari kredit generator. Beri estimasi token menurut mode hemat/standar/mendalam di `panduan/08-biaya-token.md`; bila tarif atau usage tidak tersedia, sampaikan rentang token saja dan jangan mengarang biaya uangnya. Baca biaya generator yang benar-benar tampil sebelum menekan tombol hasilkan. Jangan membeli, berlangganan, memakai kredit berbayar, atau mengaktifkan uji coba tanpa persetujuan eksplisit pengguna. Jangan menganggap kredit gratis pasti reset harian; verifikasi di akun/layar pengguna.
 8. **Produksi adegan lain.** Pertahankan bible kontinuitas. Bila hasil menyimpang jauh, perbaiki prompt satu variabel utama setiap percobaan dan catat penyebabnya.
 9. **Periksa semua klip.** Gunakan `panduan/05-pemeriksaan-kualitas.md`. Jangan menutupi cacat penting dengan penggabungan.
 10. **Gabungkan episode.** Bila semua klip siap, gunakan `scripts/gabung_episode.py` atau editor lain untuk menormalisasi ukuran, fps, dan audio.
-11. **Serahkan dan arsipkan.** Tampilkan file akhir, durasi, resolusi, adegan yang dipakai, biaya/kredit yang benar-benar terpotong, watermark, dan cacat yang masih ada. Simpan storyboard, prompt final, keyframe, path file akhir, ID proyek generator bila ada, hasil cek audio, dan catatan QA. Minta persetujuan sebelum publikasi.
+11. **Serahkan dan arsipkan.** Tampilkan file akhir, durasi, resolusi, adegan yang dipakai, estimasi/aktual biaya token agent, kredit generator yang benar-benar terpotong, watermark, dan cacat yang masih ada. Simpan storyboard, prompt final, keyframe, path file akhir, ID proyek generator bila ada, hasil cek audio, dan catatan QA. Minta persetujuan sebelum publikasi.
 
 ## Aturan visual
 
@@ -77,4 +77,5 @@ Baca `panduan/02-prompt-adegan.md` dan `panduan/07-referensi-visual.md` sebelum 
 - Pemeriksaan: `panduan/05-pemeriksaan-kualitas.md`
 - Publikasi: `panduan/06-publikasi.md`
 - Referensi visual dan keyframe: `panduan/07-referensi-visual.md`
+- Estimator biaya token agent: `panduan/08-biaya-token.md` dan `scripts/hitung_biaya_token.py`
 - Contoh lengkap: `contoh/ayam-goreng-tepi-sungai/`

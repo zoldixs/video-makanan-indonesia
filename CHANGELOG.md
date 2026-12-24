@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.3 — 2026-12-24
+
+- Tambahkan estimator biaya token agent yang terpisah dari kredit generator video.
+- Tambahkan mode perencanaan hemat, standar, dan mendalam beserta rentang tokennya.
+- Tambahkan rumus input/cache read/cache write/output dan script `hitung_biaya_token.py`.
+- Tambahkan field `biaya_token` pada manifest dan pemeriksaan konsistensinya.
+- Wajibkan laporan akhir memisahkan estimasi/aktual token agent dari kredit generator terpotong.
+
 ## 0.1.2 — 2026-12-24
 
 - Tambahkan hook 0–3 detik, puncak perubahan visual, dan sentuhan segar sebagai beat wajib.
