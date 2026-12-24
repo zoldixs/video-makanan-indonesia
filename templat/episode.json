@@ -1,0 +1,106 @@
+{
+  "judul": "Judul episode",
+  "format": {
+    "rasio": "9:16",
+    "lebar": 720,
+    "tinggi": 1280,
+    "durasi_target_detik": 40
+  },
+  "lokasi": "Lokasi Indonesia, waktu, dan cuaca",
+  "makanan": [
+    "makanan utama",
+    "pendamping"
+  ],
+  "kontinuitas": {
+    "penanda_lokasi": [],
+    "lengan_pakaian": "",
+    "alat": [],
+    "wadah": [],
+    "cahaya_cuaca": "",
+    "gaya": "hand-drawn 2D anime, serene nostalgic, soft warm light"
+  },
+  "adegan": [
+    {
+      "nomor": 1,
+      "nama": "Pembuka",
+      "durasi_detik": 8,
+      "tujuan": "Memperkenalkan lokasi dan bahan",
+      "visual": "Lokasi dan bahan diperkenalkan",
+      "kamera": "slow gentle push-in",
+      "audio": "ambient pelan",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian setting. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-01.mp4",
+      "status": "rencana"
+    },
+    {
+      "nomor": 2,
+      "nama": "Persiapan",
+      "durasi_detik": 8,
+      "tujuan": "Menyiapkan bumbu atau bahan",
+      "visual": "Bumbu atau bahan disiapkan",
+      "kamera": "static close-up",
+      "audio": "bunyi persiapan pelan",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian setting. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-02.mp4",
+      "status": "rencana"
+    },
+    {
+      "nomor": 3,
+      "nama": "Memasak",
+      "durasi_detik": 8,
+      "tujuan": "Menunjukkan transformasi makanan",
+      "visual": "Makanan berubah saat dimasak",
+      "kamera": "slow push-in",
+      "audio": "bunyi memasak",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian setting. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-03.mp4",
+      "status": "rencana"
+    },
+    {
+      "nomor": 4,
+      "nama": "Penyajian",
+      "durasi_detik": 8,
+      "tujuan": "Menampilkan makanan selesai",
+      "visual": "Makanan selesai disajikan mengepul",
+      "kamera": "gentle pan",
+      "audio": "ambient dan uap makanan",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian setting. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-04.mp4",
+      "status": "rencana"
+    },
+    {
+      "nomor": 5,
+      "nama": "POV makan",
+      "durasi_detik": 8,
+      "tujuan": "Penutup orang pertama saat suapan pertama",
+      "visual": "Tangan mengambil makanan dan membawanya mendekat ke kamera",
+      "kamera": "first-person POV",
+      "audio": "ambient pelan dan bunyi suapan lembut",
+      "prompt": "Hand-drawn 2D anime, first-person POV eating scene. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-05.mp4",
+      "status": "rencana"
+    }
+  ],
+  "publikasi": {
+    "caption": "",
+    "hashtag": [
+      "#MakananIndonesia",
+      "#AnimeCooking",
+      "#FoodAnimation",
+      "#AIGenerated"
+    ],
+    "cover": "1080x1920, teks ditambahkan saat edit",
+    "judul_shorts": "",
+    "komentar_tersemat": ""
+  },
+  "hook": "Peristiwa visual yang terbaca dalam 0-3 detik pertama",
+  "puncak_visual": "Perubahan warna/tekstur terpenting saat makanan matang",
+  "sentuhan_segar": "Jeruk, sambal, herba, bawang goreng, kelapa, atau madu",
+  "referensi": {
+    "contact_sheet": "",
+    "video": "",
+    "batas_detik_generator": null,
+    "audio_referensi_dipakai": false,
+    "keyframe_hook": ""
+  }
+}

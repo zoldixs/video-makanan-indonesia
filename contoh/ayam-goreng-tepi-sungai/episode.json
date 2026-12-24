@@ -1,0 +1,126 @@
+{
+  "judul": "Ayam Goreng, Tempe, dan Sambal Terasi di Tepi Sungai",
+  "format": {
+    "rasio": "9:16",
+    "lebar": 720,
+    "tinggi": 1280,
+    "durasi_target_detik": 40
+  },
+  "lokasi": "Tepi sungai Indonesia yang tenang saat fajar, kabut tipis, batu datar, pepohonan hijau",
+  "makanan": [
+    "ayam goreng",
+    "tempe goreng",
+    "sambal terasi",
+    "nasi putih dalam bakul bambu"
+  ],
+  "kontinuitas": {
+    "penanda_lokasi": [
+      "sungai tenang",
+      "batu datar besar",
+      "bakul bambu",
+      "cobek batu gelap",
+      "wajan hitam kecil"
+    ],
+    "lengan_pakaian": "lengan panjang marun tua",
+    "alat": [
+      "cobek dan ulekan batu",
+      "wajan hitam",
+      "sutil kayu",
+      "bakul bambu",
+      "piring enamel"
+    ],
+    "wadah": [
+      "bakul bambu",
+      "piring enamel putih",
+      "mangkuk kecil"
+    ],
+    "cahaya_cuaca": "fajar hangat lembut, kabut tipis, tidak hujan",
+    "gaya": "hand-drawn 2D anime, serene nostalgic, soft warm light, slow camera"
+  },
+  "adegan": [
+    {
+      "nomor": 1,
+      "nama": "Bakul dibuka di tepi sungai",
+      "durasi_detik": 8,
+      "tujuan": "Memperkenalkan lokasi, bahan, dan suasana fajar",
+      "visual": "Tangan berlengan marun membuka bakul bambu di batu datar; nasi mengepul, ayam berbumbu, tempe, cabai, bawang, dan terasi tersusun rapi, sungai berkabut di latar",
+      "kamera": "slow gentle push-in",
+      "audio": "sungai pelan, burung jauh, daun bambu berdesir",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian riverbank at dawn, soft warm light and thin mist over calm water. Hands in deep maroon sleeves open a woven bamboo rice basket on a flat stone, revealing steaming rice beside marinated chicken, tempeh, red chilies, shallots, and shrimp paste. A dark stone mortar and small black wok wait nearby. Slow gentle push-in, quiet river ambience and distant birds, no dialogue, no readable text, no extra people, consistent props and character design. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-01.mp4",
+      "status": "contoh"
+    },
+    {
+      "nomor": 2,
+      "nama": "Mengulek sambal terasi",
+      "durasi_detik": 8,
+      "tujuan": "Momen persiapan paling khas dan ritmis",
+      "visual": "Close-up tangan mengulek cabai merah, bawang, dan terasi di cobek batu gelap sampai sambal merah kasar terbentuk",
+      "kamera": "static close-up with very slow push-in",
+      "audio": "ulekan batu pelan, sungai di latar",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian riverbank at dawn, soft warm light and thin mist. Close-up of hands in deep maroon sleeves grinding red chilies, shallots, and shrimp paste in a dark volcanic stone mortar on a flat riverside stone, the woven bamboo rice basket softly visible beside it. Slow gentle push-in, quiet river ambience and soft rhythmic mortar sounds, no dialogue, no readable text, no extra people, consistent props and character design. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-02.mp4",
+      "status": "contoh"
+    },
+    {
+      "nomor": 3,
+      "nama": "Ayam dan tempe digoreng",
+      "durasi_detik": 8,
+      "tujuan": "Transformasi bahan menjadi keemasan dan renyah",
+      "visual": "Ayam berbumbu dan tempe digoreng dalam wajan hitam kecil di atas tungku batu; minyak berdesis, warna berubah keemasan, sutil kayu membalik satu potong ayam",
+      "kamera": "slow push-in toward the wok",
+      "audio": "minyak berdesis lembut, api kecil, sungai pelan",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian riverbank at dawn, soft warm light and thin mist. Marinated chicken and tempeh fry golden in a small black wok over a simple stone stove; one hand in a deep maroon sleeve turns a piece of chicken with a wooden spatula while fragrant steam rises. The dark stone mortar and bamboo rice basket remain nearby. Slow gentle push-in, soft sizzling oil, small fire crackle, quiet river ambience, no dialogue, no readable text, no extra people, consistent props and character design. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-03.mp4",
+      "status": "contoh"
+    },
+    {
+      "nomor": 4,
+      "nama": "Disajikan di batu tepi sungai",
+      "durasi_detik": 8,
+      "tujuan": "Menampilkan hasil lengkap yang mengepul",
+      "visual": "Ayam goreng keemasan, tempe, sambal terasi, dan nasi bakul tersaji di piring enamel serta daun pisang di batu datar; tangan meletakkan potongan ayam terakhir",
+      "kamera": "gentle pan across the serving",
+      "audio": "sungai, burung jauh, bunyi piring enamel pelan",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian riverbank at dawn, soft warm light and thin mist. Golden fried chicken, fried tempeh, vivid red shrimp-paste sambal, and steaming rice from a woven bamboo basket are served on a white enamel plate and banana leaf atop a flat stone. A hand in a deep maroon sleeve places the final piece of chicken as gentle steam rises. Slow pan across the meal, quiet river ambience and distant birds, no dialogue, no readable text, no extra people, consistent props and character design. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-04.mp4",
+      "status": "contoh"
+    },
+    {
+      "nomor": 5,
+      "nama": "POV suapan pertama",
+      "durasi_detik": 8,
+      "tujuan": "Penutup orang pertama yang dekat dan memuaskan",
+      "visual": "Dari POV orang pertama, tangan mengambil nasi, ayam goreng, dan sambal terasi lalu membawanya mendekat ke kamera; sungai berkabut terlihat lembut di latar",
+      "kamera": "first-person POV, slow natural hand movement",
+      "audio": "sungai pelan, bunyi suapan lembut, burung jauh",
+      "prompt": "Hand-drawn 2D anime, serene nostalgic Indonesian riverbank at dawn, soft warm light and thin mist. First-person POV eating scene: hands in deep maroon sleeves gather warm rice, a piece of golden fried chicken, and red shrimp-paste sambal from an enamel plate, then bring the first bite slowly toward the camera. Calm river and bamboo rice basket softly visible in the background. Natural slow POV movement, quiet river ambience and gentle eating sounds, no dialogue, no readable text, no visible face, no extra people, consistent props and character design. Fresh scene-matched sound design following the visible action; do not reuse reference audio; no music; no narration.",
+      "berkas": "klip/adegan-05.mp4",
+      "status": "contoh"
+    }
+  ],
+  "publikasi": {
+    "caption": "Ayam goreng, tempe, sambal terasi, dan nasi bakul di tepi sungai 🌿 Animasi makanan Indonesia yang syahdu, dari ulekan sampai suapan pertama. #AyamGoreng #SambalTerasi #MakananIndonesia #AnimeCooking #FoodAnimation #AIGenerated",
+    "hashtag": [
+      "#AyamGoreng",
+      "#SambalTerasi",
+      "#MakananIndonesia",
+      "#AnimeCooking",
+      "#FoodAnimation",
+      "#AIGenerated"
+    ],
+    "cover": "1080x1920, teks ditambahkan saat edit",
+    "judul_shorts": "",
+    "komentar_tersemat": ""
+  },
+  "hook": "Bakul nasi dibuka di batu tepi sungai berkabut, uap naik dan bahan terlihat dalam tiga detik pertama",
+  "puncak_visual": "Ayam dan tempe berubah keemasan dan renyah di wajan hitam",
+  "sentuhan_segar": "Sambal terasi merah diletakkan di samping ayam goreng dan nasi mengepul",
+  "referensi": {
+    "contact_sheet": "",
+    "video": "",
+    "batas_detik_generator": null,
+    "audio_referensi_dipakai": false,
+    "keyframe_hook": ""
+  }
+}

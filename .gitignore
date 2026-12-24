@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+klip/
+hasil/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+.DS_Store
